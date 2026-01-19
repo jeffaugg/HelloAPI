@@ -15,6 +15,7 @@ if (app.Environment.IsDevelopment())
     app.UseSwaggerUi( options => 
     {
         options.Path = "/swagger";
+        options.DocumentPath = "/openapi/v1.json";
     });
 }
 

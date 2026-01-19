@@ -7,8 +7,8 @@ using Microsoft.AspNetCore.Mvc;
 namespace HelloAPI.Controllers
 {
     [ApiController]
-    [Route("api/[controller]")]
-    public class HelloControlller : ControllerBase
+    [Route("/")]
+    public class HelloController : ControllerBase
     {
         [HttpGet]
         public IActionResult Get()

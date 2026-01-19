@@ -44,3 +44,4 @@
 /home/jeffaugg/www/eteg/HelloAPI/obj/Debug/net10.0/HelloAPI.pdb
 /home/jeffaugg/www/eteg/HelloAPI/obj/Debug/net10.0/HelloAPI.genruntimeconfig.cache
 /home/jeffaugg/www/eteg/HelloAPI/obj/Debug/net10.0/ref/HelloAPI.dll
+/home/jeffaugg/www/eteg/HelloAPI/obj/Debug/net10.0/HelloAPI.sourcelink.json
